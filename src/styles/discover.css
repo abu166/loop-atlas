@@ -1,0 +1,52 @@
+.hero { display: grid; grid-template-columns: 1fr 1.04fr; align-items: stretch; gap: clamp(2rem, 5vw, 5.5rem); padding-block: clamp(2.5rem, 4.1vw, 4rem); }
+.hero-copy { align-self: center; }
+.hero h1, .search-heading h1 { font: 750 clamp(4.3rem, 6.6vw, 6.4rem)/.86 var(--display); letter-spacing: -.05em; word-spacing: .035em; margin: 1.3rem 0 1rem; }
+h1 em { font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; letter-spacing: -.035em; word-spacing: .02em; font-size: 1.11em; }
+.hero-copy > p { font-size: clamp(1rem, 1.25vw, 1.12rem); line-height: 1.46; margin: 1.25rem 0 1.5rem; color: #55574f; }
+.search-box { display: flex; align-items: center; gap: .7rem; width: 100%; background: #fff; border: 1.5px solid var(--ink); border-radius: .5rem; padding: .32rem; padding-left: .93rem; min-height: 3.25rem; box-shadow: 2px 3px 0 var(--ink); }
+.search-box:focus-within { outline: 2px solid #91a947; outline-offset: 3px; }
+.search-box > svg { flex: none; color: #686a60; }
+.search-box input { width: 0; flex: 1; font-size: 1rem; border: 0; padding: .42rem 0; outline: 0; background: transparent; }
+.search-box input::-webkit-search-cancel-button { display: none; }
+.search-box input::placeholder { color: #777970; }
+.submit-search { font-size: .96rem; align-self: stretch; font-weight: 750; background: var(--lime); padding: .47rem 1.18rem; border: 1.3px solid var(--ink); border-radius: .3rem; }
+.suggestions { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem .92rem; margin-top: .8rem; color: var(--muted); font-size: .84rem; }
+.suggestions > span { font-family: var(--mono); font-size: .74rem; text-transform: uppercase; color: #73756a; }
+.suggestions button { color: #383a32; text-decoration: underline; text-underline-offset: .2rem; text-decoration-color: #a5a69b; }
+.suggestions button:hover { text-decoration-color: #191a16; }
+.feature { position: relative; min-height: 20rem; width: 100%; border-radius: .75rem; overflow: hidden; background: #161714; color: #fcfcf6; display: block; isolation: isolate; text-align: left; }
+.feature > img { width: 100%; height: 87%; position: absolute; inset: 6% 0 auto; object-fit: contain; }
+.feature-grid { position: absolute; inset: 0; opacity: .19; background-image: linear-gradient(#888d6c 1px,transparent 1px),linear-gradient(90deg,#888d6c 1px,transparent 1px); background-size: 41px 41px; mask-image: radial-gradient(ellipse at center,transparent 32%,black 93%); }
+.feature-top, .feature-bottom { position: absolute; left: 1.35rem; right: 1.35rem; display: flex; align-items: center; justify-content: space-between; }
+.feature-top { top: 1.15rem; color: #d9e3c9; font-size: .72rem; letter-spacing: .1em; }
+.feature-top > span { display: flex; align-items: center; gap: .48rem; }
+.feature-top > span svg { color: var(--lime); }
+.feature-top > svg { color: #c4c9b4; }
+.feature-bottom { bottom: 1.15rem; align-items: end; }
+.feature-bottom b { display: block; font: 650 1.2rem/1.1 var(--display); letter-spacing: -.035em; }
+.feature-bottom small { color: #b6baac; font-size: .78rem; display: block; margin-top: .24rem; }
+.feature-format { border: 1px solid #757b67; color: #e9efdf; padding: .16rem .34rem; border-radius: .2rem; font-size: .7rem; }
+.register { color: #7c836a; position: absolute; top: 49%; display: flex; }
+.reg-left { left: 1.4rem; } .reg-right { right: 1.4rem; }
+.feature:hover .feature-top > svg { color: var(--lime); }
+.search-heading { padding-block: 2.5rem 2.1rem; max-width: 47rem; }
+.search-heading h1 { font-size: clamp(2.7rem, 5vw, 4.3rem); margin: 1.2rem 0 1.65rem; }
+@media (min-width: 1560px) { .feature { min-height: 25rem; } }
+@media (max-width: 900px) {
+  .hero { gap: 2rem; grid-template-columns: 1fr .95fr; }
+  .hero h1 { font-size: clamp(3.9rem, 8.5vw, 5.2rem); }
+  .desktop-break { display: none; }
+}
+@media (max-width: 680px) {
+  .hero { display: flex; flex-direction: column; gap: 1.65rem; padding-block: 2rem 1.7rem; }
+  .hero-copy { width: 100%; }
+  .hero h1 { font-size: clamp(3.5rem, 13.5vw, 5.5rem); margin: 1rem 0 .9rem; }
+  .hero h1 { line-height: .93; }
+  .hero-copy > p { margin: .95rem 0 1.1rem; max-width: 29rem; }
+  .feature { min-height: 0; height: clamp(12.5rem, 49vw, 17rem); }
+  .feature img { height: 100%; inset: 0; }
+  .feature-top, .feature-bottom { left: .95rem; right: .95rem; }
+  .feature-top { top: .85rem; } .feature-bottom { bottom: .8rem; }
+  .feature-bottom b { font-size: 1.05rem; }
+  .search-heading { padding-block: 1.8rem; }
+}

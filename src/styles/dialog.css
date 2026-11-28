@@ -1,0 +1,17 @@
+.clip-dialog { padding: 0; border: 1px solid var(--ink); border-radius: .9rem; background: var(--paper); color: var(--ink); width: min(34rem, calc(100% - 1.5rem)); max-height: 90dvh; box-shadow: 0 20px 90px #0004; }
+.clip-dialog::backdrop { background: #151710a8; }
+.dialog-head { display: flex; align-items: center; justify-content: space-between; padding: .55rem .85rem .55rem 1.2rem; }
+.dialog-art { position: relative; display: grid; place-items: center; height: clamp(10rem, 34vh, 19rem); background: #171814; color: white; }
+.dialog-art img, .dialog-art canvas { width: 100%; height: 100%; display: block; object-fit: contain; position: absolute; inset: 0; }
+.play-control { position: absolute; bottom: .65rem; right: .65rem; display: grid; place-items: center; width: 2.3rem; height: 2.3rem; border-radius: 50%; border: 1px solid #ffffff70; background: #151710d9; color: #fff; }
+.dialog-body { padding: 1.25rem; }
+.detail-meta { color: var(--muted); }
+.dialog-body h2 { font: 720 2.05rem/1.04 var(--display); letter-spacing: -.055em; margin: .5rem 0 .35rem; overflow-wrap: anywhere; }
+.byline,.credit-note { color: var(--muted); margin: 0; font-size: .88rem; }
+.detail-actions { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1.1rem 0; }
+.dialog-status { font-size: .88rem; color: #4b5829; margin: .6rem 0; }
+.dialog-status:empty { display: none; }
+.source-line { display: flex; flex-wrap: wrap; gap: .6rem 1.05rem; padding-top: .85rem; border-top: 1px solid var(--rule); }
+.source-line a { display: inline-flex; align-items: center; gap: .3rem; text-underline-offset: .17rem; font-size: .83rem; }
+.credit-note { margin-top: .7rem; font-size: .78rem; line-height: 1.4; }
+.manual-copy { width: 100%; padding: .5rem; margin-bottom: .6rem; }

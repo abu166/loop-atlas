@@ -1,0 +1,71 @@
+[
+  {
+    "id": "horse-in-motion",
+    "title": "Horse in Motion",
+    "author": "Eadweard Muybridge (photography), Avelludo (animation)",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Horse_in_Motion_-_Sallie_Gardner_(animation).gif#Licensing",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Horse_in_Motion_-_Sallie_Gardner_(animation).gif",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/Horse_in_Motion_-_Sallie_Gardner_%28animation%29.gif",
+    "width": 432,
+    "height": 301,
+    "gif": "horse-in-motion.gif",
+    "poster": "horse-in-motion.webp",
+    "transformation": "Resized and re-encoded for the gallery; WebP poster extracted from the animation.",
+    "tags": [
+      "horse",
+      "gallop",
+      "photography",
+      "motion study",
+      "animals",
+      "vintage",
+      "black and white"
+    ]
+  },
+  {
+    "id": "planet-turn",
+    "title": "Earth in Rotation",
+    "author": "NASA/DSCOVR",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Earth-EpicDay260-20150917_(cropped).gif#Licensing",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Earth-EpicDay260-20150917_(cropped).gif",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Earth-EpicDay260-20150917_%28cropped%29.gif",
+    "width": 320,
+    "height": 320,
+    "gif": "planet-turn.gif",
+    "poster": "planet-turn.webp",
+    "transformation": "Resized and re-encoded for the gallery; WebP poster extracted from the animation.",
+    "tags": [
+      "earth",
+      "space",
+      "planet",
+      "rotation",
+      "orbit",
+      "clouds",
+      "NASA"
+    ]
+  },
+  {
+    "id": "geranium-unfolding",
+    "title": "Geranium Unfolding",
+    "author": "Andrew Dunn",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:GeraniumFlowerUnfurl2.gif",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d0/GeraniumFlowerUnfurl2.gif",
+    "width": 360,
+    "height": 270,
+    "gif": "geranium-unfolding.gif",
+    "poster": "geranium-unfolding.webp",
+    "transformation": "Resized, sampled every third frame with timing retained, and re-encoded; WebP poster extracted from the animation. Derivatives retain CC BY-SA 2.0.",
+    "tags": [
+      "flower",
+      "flowers",
+      "bloom",
+      "nature",
+      "garden",
+      "botanical",
+      "time lapse"
+    ]
+  }
+]
